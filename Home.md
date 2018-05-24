@@ -1,42 +1,53 @@
-Welcome to the ess_file_formats wiki!
+# ESS file formats
 
 
-CIF
-File format
 
-Crystallographic Information File – standardized text file format
+## CIF 
 
-HDF5
-Data format
+File format 
 
-HDF5 is a community standard data model, library, and file format for storing and managing data.
+Crystallographic Information File – standardized text file format 
 
-JSON
-Data format
 
-JavaScript Object Notation – lightweight data-interchange format
+## HDF5 
 
-NeXus
-Data format
+Data format 
 
-An international scientific standard for neutron data format
+HDF5 is a community standard data model, library, and file format for storing and managing data. 
 
-ODF
-File format
+## JSON 
 
-Open Document format for structured information (documents, spreadsheets etc.)
+Data format 
 
-OpenXML
-File format
+JavaScript Object Notation – lightweight data-interchange format 
 
-Office Open XML format for structured information (documents, spreadsheets etc.)
 
-PDF
-File format
+## NeXus 
 
-Portable Document Format – open standard
+Data format 
 
-RST
-File format
+An international scientific standard for neutron data format 
 
-reStructuredText – file format for technical documentation
+## ODF 
+
+File format 
+
+Open Document format for structured information (documents, spreadsheets etc.) 
+
+## OpenXML 
+
+File format 
+
+Office Open XML format for structured information (documents, spreadsheets etc.) 
+
+## PDF 
+
+File format 
+
+Portable Document Format – open standard 
+
+## RST 
+
+File format 
+
+reStructuredText – file format for technical documentation 
