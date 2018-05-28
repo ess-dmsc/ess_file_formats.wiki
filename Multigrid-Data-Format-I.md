@@ -9,9 +9,13 @@ The columns include
 1. stats.readouts,
 2. stats.discards, 
 3. local.entries,
-4. global.entries, local.nonzero,
-              local.firstnonzero, local.lastnonzero, global.nonzero,
-              global.firstnonzero, global.lastnonzero
+4. global.entries
+5. local.nonzero,
+6. local.firstnonzero, 
+7. local.lastnonzero, 
+8. global.nonzero,
+9. global.firstnonzero, 
+10. global.lastnonzero
 
 https://github.com/ess-dmsc/event-formation-unit/tree/master/dataformats/multigrid
 
