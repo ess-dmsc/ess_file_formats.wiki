@@ -1,6 +1,7 @@
 Welcome to the ESS file formats repository
 
 Data in the repositories will have a high level of interoperability by using widely accepted community standards for data formats.
+For pre-existing legacy formats, we save the format details on this repository.
 
 Below we compile some of the data file format standards used.
 
