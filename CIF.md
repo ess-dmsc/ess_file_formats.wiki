@@ -1,4 +1,4 @@
-
+(Crystallographic Information File)
 
 Syntax Definition 
 
