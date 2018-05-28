@@ -1,4 +1,5 @@
-Welcome to the ess_file_formats wiki!
+Welcome to the ESS file formats repository
+
 
 
 [[CIF|CIF]]
