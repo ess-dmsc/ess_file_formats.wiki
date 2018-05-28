@@ -1,1 +1,1 @@
-![DMSC](assets/screamingudder.png)
+![DMSC](https://github.com/garethcmurphy/ess_file_formats/blob/master/assets/screamingudder.png)
