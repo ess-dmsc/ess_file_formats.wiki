@@ -13,7 +13,7 @@ Below we compile some of the data file format standards used.
 
 [[Multigrid Data Format |Multigrid-Data-Format-I]]
 
-[[NeXuS|NeXuS]]
+[[NeXus|NeXuS]]
 
 [[Zaba|Zaba]]
 
