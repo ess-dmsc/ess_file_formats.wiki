@@ -4,9 +4,9 @@ SONDE file format is CSV
 
 Data heading are
 
-hdr_hdrtime 
-trigger_type
-hold_delay
-triggering_asic
-triggering_channel
-sample
+* hdr_hdrtime 
+* trigger_type
+* hold_delay
+* triggering_asic
+* triggering_channel
+* sample
