@@ -1,4 +1,4 @@
-SONDE file format is CSV 
+SONDE file format is comma separated variables (CSV) 
 
 6 columns of data
 
