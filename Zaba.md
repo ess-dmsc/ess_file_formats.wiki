@@ -4,7 +4,7 @@
 
 4 column flat file ASCII text format
 
-# Variable names
+## Variable names
 
 Columns 
 1. Time Stamp
@@ -12,7 +12,7 @@ Columns
 3. Channel number (0-31 wires, 32-63 strips)
 4. Area or amplification or energy
 
-# How to read
+## How to read
 
 Any ASCII file reader
 
