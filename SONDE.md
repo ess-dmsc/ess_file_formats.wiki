@@ -1,7 +1,10 @@
+Syntax:
+
 SONDE file format is comma separated variables (CSV) 
 
 6 columns of data
 
+Variables contained in the file:
 Data heading are
 
 * hdr_hdrtime 
