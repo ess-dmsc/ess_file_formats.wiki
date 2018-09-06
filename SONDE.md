@@ -17,4 +17,7 @@ Data heading are
 
 ## Code needed to read the format
 
-Any CSV reader, e.g. python csv.reader, Excel etc
+Any CSV reader, e.g.
+ 
+- Python csv.reader https://docs.python.org/3/library/csv.html, 
+- Excel etc
