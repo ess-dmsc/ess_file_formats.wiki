@@ -9,7 +9,7 @@ For details, see the following three documents:
 
 [Logical geometry](https://github.com/garethcmurphy/ess_file_formats/blob/master/assets/multigrid/logical_detector_geometry.docx)
 
-[File format description](https://github.com/garethcmurphy/ess_file_formats/blob/master/assets/multigrid/batch_data_analysis.docx)
+[Tool for Batch Data analysis](https://github.com/garethcmurphy/ess_file_formats/blob/master/assets/multigrid/batch_data_analysis.docx)
 
 
 https://github.com/ess-dmsc/event-formation-unit/tree/master/dataformats/multigrid
