@@ -1,6 +1,7 @@
 ## Syntax:
 
 SONDE file format is comma separated variables (CSV) 
+https://tools.ietf.org/html/rfc4180.html
 
 6 columns of data
 
@@ -15,3 +16,5 @@ Data heading are
 * sample
 
 ## Code needed to read the format
+
+Any CSV reader, e.g. python csv.reader, Excel etc
