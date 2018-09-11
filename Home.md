@@ -21,6 +21,11 @@ Below we compile some of the data file format standards used.
 
 [[NeXus|NeXuS]]
 
+[[NMX|NMX]]
+
+
+[[V20|V20]]
+
 [[Zaba|Zaba]]
 
 
