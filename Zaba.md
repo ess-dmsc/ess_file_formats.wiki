@@ -1,7 +1,7 @@
 ## Syntax
 
 
-
+Data format used for Multiblade
 4 column flat file ASCII text format
 
 ## Variable names
