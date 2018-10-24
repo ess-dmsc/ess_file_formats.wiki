@@ -1,7 +1,8 @@
 ## Syntax
 
 
-Data format used for Multiblade
+Data format used for [Multi-Blade](https://doi.org/10.1098/rspa.2018.0266) Detector.
+
 4 column flat file ASCII text format
 
 ## Variable names
