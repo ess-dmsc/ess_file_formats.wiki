@@ -1,7 +1,7 @@
 ## Syntax
 
 
-Data format used for [Multi-Blade](https://doi.org/10.1098/rspa.2018.0266) Detector.
+Data format used for [Multi-Blade](https://doi.org/10.1098/rspa.2018.0266) boron-10-based gaseous detector.
 
 4 column flat file ASCII text format
 
