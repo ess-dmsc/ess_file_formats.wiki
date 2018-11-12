@@ -1,8 +1,6 @@
-## Syntax
+## Syntax/File Format
 
-
-
-HDf5 file
+Hdf5 file
 
 ## Variable names
 
