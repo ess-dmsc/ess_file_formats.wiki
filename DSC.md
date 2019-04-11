@@ -1,6 +1,6 @@
 # Description of the data
 
-1) First round of experiments: No calibration set was used in the instrument thus leading to the V/mg unit for the “heat exchange” values.
+1) First round of experiments: No calibration set was used in the instrument thus leading to the  µ V/mg unit for the “heat exchange” values.
 
 -	ExpDat_MCF7_NTC_no_calibration.txt: Differential scanning calorimetry (DSC) data for breast cancer cells (MCF-7). 
 -	ExpDat_MCF7_TC_no_calibration.txt: Differential scanning calorimetry DSC data for breast cancer cells (MCF-7) treated with 15nM of paclitaxel for 24h. 
@@ -8,9 +8,13 @@
 The data are divided as follows:
 
 Segment 1: cooling the sample to -100&deg;C  (20K/min)
+
 Segment 2: heating the sample to 37&deg;C (5K/min)
+
 Segment 3: isothermal at 37&deg;C (60 min)
+
 Segment 4: cooling to -100&deg;C (5K/min)
+
 Segment 5: heating to 60&deg;C (5K/min)
 
 1.2) Instrument: Netzsch DSC 214 Polyma calorimeter
